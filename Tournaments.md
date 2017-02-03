@@ -71,7 +71,7 @@ Deletes the tournament.
 
 ```php
 $params = [
-  'tournament[name]' => "Player 1",
+  'participant[name]' => "Player 1",
 ];
 $tournament->addParticipant($params);
 ```
@@ -85,10 +85,10 @@ Will return a `Reflex\Challonge\Models\Participant` instance.
 ```php
 $params = [
   [
-    'tournament[name]' => "Player 2",
+    'participant[name]' => "Player 2",
   ],
   [
-    'tournament[name]' => "Player 3",
+    'participant[name]' => "Player 3",
   ],
 ];
 $tournament->bulkAddParticipant($params);
