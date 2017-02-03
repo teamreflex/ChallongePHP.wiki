@@ -1,0 +1,1 @@
+`composer require team-reflex/challonge-php`
