@@ -14,7 +14,7 @@ $match = $challonge->getMatches('teamreflex-bracket1', 'matchId');
 
 Returns a `Reflex\Challonge\Models\Match` instance for the given tournament and match ID.
 
-### Update Participant
+### Update Match
 
 ```php
 $params = [
