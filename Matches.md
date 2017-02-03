@@ -24,6 +24,6 @@ $params = [
 $match->update($params);
 ```
 
-Match attributes can be found here: http://api.challonge.com/v1/documents/matches/update
+You can see all available params here: http://api.challonge.com/v1/documents/matches/create
 
 Updates the match attributes.
