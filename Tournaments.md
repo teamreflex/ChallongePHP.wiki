@@ -1,3 +1,13 @@
+### Get Tournament
+
+```php
+$tournament = $challonge->getTournament('teamreflex-bracket1');
+```
+
+Returns `Reflex\Challonge\Models\Tournament` for the given bracket.
+
+The bracket name syntax is: subdomain-bracketId. If you aren't using a subdomain, then you would just use bracketId.
+
 ### Get Tournaments
 
 ```php
