@@ -7,6 +7,8 @@ $params = [
 $participant->update($params);
 ```
 
+You can see all available params here: http://api.challonge.com/v1/documents/participants/create
+
 Updates the participant attributes.
 
 ### Delete Participant
